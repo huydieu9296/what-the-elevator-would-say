@@ -1,8 +1,8 @@
 # What the Elevator Would Say
 
 ![bounty](https://make.fun/badge/u-eager-stork-81-9647-what-the-elevator-would-say-90844958.svg)
-![rank](https://make.fun/badge/huydieu9296/what-the-elevator-would-say/rank.svg)
-![reward](https://make.fun/badge/huydieu9296/what-the-elevator-would-say/reward.svg)
+![rank](https://make.fun/badge/u-eager-stork-81-9647-what-the-elevator-would-say-90844958/huydieu9296/what-the-elevator-would-say/rank.svg)
+![reward](https://make.fun/badge/u-eager-stork-81-9647-what-the-elevator-would-say-90844958/huydieu9296/what-the-elevator-would-say/reward.svg)
 
 A one-line entry for the [make.fun bounty](https://make.fun/bounty/u-eager-stork-81-9647-what-the-elevator-would-say-90844958): the funniest thing an elevator would say if it could talk, in the elevator's own voice, at most 120 characters.
 
