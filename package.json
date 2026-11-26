@@ -1,0 +1,1 @@
+{"description":"What the Elevator Would Say — a one-line make.fun bounty entry in the elevator's own voice","license":"MIT","name":"what-the-elevator-would-say","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
